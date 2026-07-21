@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final: Ope!CLICKER</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+    <!-- import font -->
+</head>
+<body>
+    <div class="allWrapper">
+
+        <h1 id="pageTitle">Ope!CLICKER</h1>
+        <div class="gameAndScoreWrapper">
+
+            <div class="gameButtons">
+            <button id="startButton"><span>START</span></button>
+            <button id="pauseButton"><span>PAUSE</span></button>
+
+        </div>
+        <div class="gameWrapper">
+
+            <!-- gameBG should be a snowy woods image-->
+            <div id="gameBG"></div>
+            <!-- ope is the "Ope!" popup -->
+            <div class="ope"></div>
+            <!-- charWrapper is where the pixel character appears -->
+            <div class="charWrapper">
+
+                <div id="noOpe">unclicked</div>
+                <div id="yesOpe" hidden="yes">clicked</div>
+
+            </div>
+
+        </div>
+        <!-- scoreWrapper is positioned below the game box -->
+        <div class="scoreWrapper">
+
+            <h2 id="scoreText">OPES OPED: </h2>
+            <span id="scoreNumber"></span>
+
+        </div>
+
+        </div>
+
+    </div>
+</body>
+</html>

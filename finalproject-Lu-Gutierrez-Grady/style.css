@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(15, 9, 10);
+    color: brown;
+    font-size: larger;
+    font-weight: 1000;
+}
+
+h1 {
+    position: absolute;
+    bottom: 0;
+}
+
+div.allWrapper {
+    display: grid;
+    /* display: grid aligns contents into a single column with their current positioning */
+}
+
+div.gameAndScoreWrapper {
+    margin: 15% auto;
+    /* GET HELP MAKING THIS CENTER RIGHT AGAIN AHHH */
+
+}
+
+div.gameButtons {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+div.gameWrapper {
+    background-color: rgb(41, 45, 72);
+    height: 300px;
+    width: 300px;
+    border: .2rem solid rgb(29, 17, 19);
+    border-radius: 3%;
+}
+
+/* div.scoreWrapper {
+
+} */
+
+div.charWrapper {
+    position: relative;
+    top: 200px;
+    left: 225px;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+div.gameButtons button {
+    background-color: brown;
+    color: rgb(16, 27, 27);
+    margin: .3rem;
+    border: 3px dotted rgb(15, 9, 10);
+    border-radius: 3%;
+    width: 35%;
+    /* width pushing button text out of view when margin or padding adjusted? */
+    height: 2.5rem;
+    font-size: 1.6rem;
+    font-weight: 1000;
+}
+
+/* div.gameButtons button span {
+    margin: 2rem;
+    
+} */
+
+/* INVESTIGATE: why is the button label getting pushed out of view as margin or padding changes? font size? */
+
+span#scoreNumber {
+    font-size: x-large;
+}
+
+/* noOpe represents the not-clicked pixel character, yesOpe represents clicked state pixel character
+yesOpe should replace noOpe and VICE VERSA*/
+div#noOpe {
+    background-color: antiquewhite;
+    width: 50px;
+    height: 50px;
+}
+div#yesOpe {
+    background-color: lightseagreen;
+    width: 50px;
+    height: 50px;
+}
